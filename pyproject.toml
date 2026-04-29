@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "surface-defect-rcad"
+version = "0.1.0"
+description = "Notebook-derived codebase for robust self-supervised industrial anomaly detection experiments."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "scikit-learn",
+  "pillow",
+  "pyyaml",
+  "einops",
+  "tqdm",
+  "torch",
+  "torchvision",
+  "timm",
+  "anomalib",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["surface_defect_rcad*"]

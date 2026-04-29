@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+pillow
+pyyaml
+einops
+tqdm
+torch
+torchvision
+timm
+anomalib
